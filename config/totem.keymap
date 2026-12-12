@@ -159,7 +159,7 @@
 &kp Q          &kp W  &kp E                 &kp R                &kp T           &kp Y      &kp U                    &kp I                   &kp O    &kp P
 &kp A          &kp S  &kp D                 &kp F                &kp G           &kp H      &kp J                    &kp K                   &kp L    &kp SEMI
 &kp Z          &kp X  &kp C                 &kp V                &kp B           &kp N      &kp M                    &kp COMMA               &kp DOT  &kp SLASH
-&mt LCTRL ESC         &mt LEFT_COMMAND TAB  &lt SYMFN BACKSPACE  &kp LEFT_SHIFT  &kp SPACE  &lt (NAVNUM) LS(DELETE)  &mt RIGHT_ALT LS(TAB)           &kp SINGLE_QUOTE
+&mt LCTRL ESC         &mt LEFT_COMMAND TAB  &lt SYMFN BACKSPACE  &kp LEFT_SHIFT  &kp SPACE  &lt NAVNUM LS(DELETE)    &mt RIGHT_ALT LS(TAB)           &kp SINGLE_QUOTE
             >;
         };
 
@@ -198,7 +198,7 @@
             display-name = "MOUSE";
             bindings = <
 &none                &msc SCRL_LEFT  &mmv MOVE_UP    &msc SCRL_RIGHT  &none             &none  &none      &mmv MOVE_Y(300)     &none      &none
-&mmv (MOVE_X(-300))  &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &mmv MOVE_X(300)  &none  &mkp LCLK  &mmv (MOVE_Y(-300))  &mkp RCLK  &none
+&mmv MOVE_X(-300)    &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &mmv MOVE_X(300)  &none  &mkp LCLK  &mmv MOVE_Y(-300)    &mkp RCLK  &none
 &none                &msc SCRL_DOWN  &none           &msc SCRL_UP     &none             &none  &none      &mkp MCLK            &none      &none
 &none                                &none           &none            &none             &none  &none      &none                           &none
             >;
